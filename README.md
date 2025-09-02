@@ -7,3 +7,22 @@ Output: 2-digit year extracted from the first two digits
 
 Example:
 Input: 86021912345 → Output: 86
+Key Features
+Input Validation: Comprehensive validation for null values, length, numeric content, and leading zeros
+
+Error Handling: Clear exception messages for different validation failures
+
+Modular Design: Separate validation logic from extraction logic
+
+Unit Testing: Complete test coverage for various scenarios
+
+Documentation: Full English documentation and comments
+
+Usage
+Clone the repository
+
+Compile and run the main class
+
+Enter an 11-digit Colombian ID number
+
+The program will extract and display the birth year
